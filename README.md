@@ -9,4 +9,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0027-remove-element](https://github.com/sumedhjamdhade652003-arch/Leet_Codes_Solutions/tree/master/0027-remove-element) |
+## Math
+|  |
+| ------- |
+| [0007-reverse-integer](https://github.com/sumedhjamdhade652003-arch/Leet_Codes_Solutions/tree/master/0007-reverse-integer) |
 <!---LeetCode Topics End-->
