@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/sumedhjamdhade/Leet_Codes_Solutions/tree/master/0001-two-sum) |
 | [0027-remove-element](https://github.com/sumedhjamdhade652003-arch/Leet_Codes_Solutions/tree/master/0027-remove-element) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/sumedhjamdhade652003-arch/Leet_Codes_Solutions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 ## Two Pointers
@@ -19,4 +20,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/sumedhjamdhade652003-arch/Leet_Codes_Solutions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+## Hash Table
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/sumedhjamdhade/Leet_Codes_Solutions/tree/master/0001-two-sum) |
 <!---LeetCode Topics End-->
